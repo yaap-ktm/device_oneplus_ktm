@@ -35,9 +35,6 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/nfc/init.thn31.nfc.rc:$(TARGET_COPY_OUT_ODM)/etc/init/init.thn31.nfc.rc
 
 # Overlays
-DEVICE_PACKAGE_OVERLAYS += \
-    $(LOCAL_PATH)/overlay-yaap
-
 PRODUCT_PACKAGES += \
     OPlusFrameworksResTarget \
     OPlusSettingsProviderResTarget \
