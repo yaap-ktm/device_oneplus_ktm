@@ -10,16 +10,23 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 # Inherit from ktm device
 $(call inherit-product, device/oneplus/ktm/device.mk)
 
-# Inherit some common Lineage stuff.
-$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+# Inherit some common YAAP stuff.
+$(call inherit-product, vendor/yaap/config/common_full_phone.mk)
 
-PRODUCT_NAME := lineage_ktm
+PRODUCT_NAME := yaap_ktm
 PRODUCT_DEVICE := ktm
 PRODUCT_MANUFACTURER := OnePlus
 PRODUCT_BRAND := OnePlus
 PRODUCT_MODEL := PLQ110
 
+PRODUCT_CHARACTERISTICS := nosdcard
 PRODUCT_GMS_CLIENTID_BASE := android-oneplus
+
+# GApps
+TARGET_BUILD_GAPPS := true
+
+# Boot animation
+scr_resolution := 1272
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildDesc="qssi-user 16 BP2A.250605.015 1785914195466 release-keys" \

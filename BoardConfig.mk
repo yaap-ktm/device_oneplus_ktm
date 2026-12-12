@@ -23,6 +23,7 @@ DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += $(DEVICE_PATH)/framework_compatibi
 
 # Kernel
 TARGET_KERNEL_ADDITIONAL_FLAGS += CONFIG_KTM_DTB=y
+TARGET_KERNEL_CONFIG += vendor/oplus/bakasu.config
 
 # Properties
 TARGET_ODM_PROP += $(DEVICE_PATH)/properties/odm.prop

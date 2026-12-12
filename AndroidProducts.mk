@@ -4,4 +4,9 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/lineage_ktm.mk
+    $(LOCAL_DIR)/yaap_ktm.mk
+
+COMMON_LUNCH_CHOICES := \
+    yaap_ktm-user \
+    yaap_ktm-userdebug \
+    yaap_ktm-eng
