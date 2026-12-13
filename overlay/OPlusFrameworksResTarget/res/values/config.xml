@@ -97,4 +97,7 @@
          black in software (to avoid aliasing or emulate a cutout that is not physically existent).
          -->
     <bool name="config_fillMainBuiltInDisplayCutout">true</bool>
+
+    <!-- Match Ace 6 (ktm) 165Hz panel so YAAP Smooth Display defaults to ON on first boot -->
+    <integer name="config_defaultPeakRefreshRate">165</integer>
 </resources>
