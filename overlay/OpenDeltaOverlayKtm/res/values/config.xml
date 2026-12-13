@@ -7,9 +7,9 @@
     <string name="property_device">ro.yaap.device</string>
 
     <!-- Fallback SourceForge base URL (%s = ktm); ktm.json also sets explicit url/sha256url -->
-    <string name="url_base_full" formatted="false">https://sourceforge.net/projects/yaap-ktm/files/%s/</string>
+    <string name="url_base_full" formatted="false">https://downloads.sourceforge.net/project/yaap-ktm/%s/</string>
     <string name="url_base_full_sum" formatted="false">@string/url_base_full</string>
-    <string name="url_base_suffix">/download</string>
+    <string name="url_base_suffix"></string>
 
     <!-- Branch name in yaap-ktm/ota-info -->
     <string name="url_branch_name">main</string>
