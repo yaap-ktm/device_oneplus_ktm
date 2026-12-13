@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Property to read for ROM version -->
+    <string name="property_version">ro.yaap.version</string>
+
+    <!-- Property to read for device identifier -->
+    <string name="property_device">ro.yaap.device</string>
+
+    <!-- Fallback SourceForge base URL (%s = ktm); ktm.json also sets explicit url/sha256url -->
+    <string name="url_base_full" formatted="false">https://sourceforge.net/projects/yaap-ktm/files/%s/</string>
+    <string name="url_base_full_sum" formatted="false">@string/url_base_full</string>
+    <string name="url_base_suffix">/download</string>
+
+    <!-- Branch name in yaap-ktm/ota-info -->
+    <string name="url_branch_name">main</string>
+
+    <!-- OTA JSON, GitHub commit history (cache-busting + changelog), and optional cert.json -->
+    <string name="url_base_json" formatted="false">https://raw.githubusercontent.com/yaap-ktm/ota-info/%s/%s/%s.json</string>
+    <string name="url_api_history" formatted="false">https://api.github.com/repos/yaap-ktm/ota-info/commits?sha=%s&amp;path=%s/%s.json</string>
+    <string name="url_cert_json" formatted="false">https://raw.githubusercontent.com/yaap-ktm/ota-info/%s/%s/cert.json</string>
+
+    <!-- OnePlus Ace 6 (ktm) supports Virtual A/B performance mode -->
+    <item name="support_ab_perf_mode" type="bool">true</item>
+</resources>
