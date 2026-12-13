@@ -11,8 +11,8 @@ include device/oneplus/sm8750-common/BoardConfigCommon.mk
 
 DEVICE_PATH := device/oneplus/ktm
 
-# Assert
-TARGET_OTA_ASSERT_DEVICE := OP6113L1,PLQ110
+# Assert (AOSP/YAAP recovery requires exact single-device match; Ace 6 is always OP6113L1)
+TARGET_OTA_ASSERT_DEVICE := OP6113L1
 
 # Display
 TARGET_SCREEN_DENSITY := 560
